@@ -1,0 +1,38 @@
+.app {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #4facfe, #00f2fe);
+  font-family: Arial;
+}
+
+.card {
+  width: 420px;
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+input {
+  padding: 10px;
+  width: 70%;
+  margin: 10px;
+}
+
+button {
+  padding: 10px;
+  cursor: pointer;
+  background: #0077ff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+}
+
+.chat {
+  margin-top: 20px;
+  border-top: 1px solid #ddd;
+  padding-top: 10px;
+}
